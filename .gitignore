@@ -1,0 +1,15 @@
+# Secrets et configuration locale : jamais dans ce dépôt
+.env
+.env.*
+*.key
+*.pem
+secrets/
+settings.local.json
+
+# Fichiers de travail
+*.tmp
+*.log
+*.orig
+*.bak
+.DS_Store
+node_modules/
